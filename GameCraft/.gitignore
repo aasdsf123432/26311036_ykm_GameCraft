@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+x64/
+x86/
+Debug/
+Release/
+GameCraft/
+*.user
+*.suo
+*.ipch
+*.pdb
+*.obj
+*.log
+# NuGet 패키지는 복원으로 받는다
+packages/
